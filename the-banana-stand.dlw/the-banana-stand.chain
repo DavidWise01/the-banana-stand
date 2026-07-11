@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1245
+slug  : the-banana-stand
+seal  : 159e266adf375e28e78454bc8e1ce9e334bf6c50db82a1f62f52ec6dbef7d466
+prev  : 41b239fb098c8e3868bd4675208af758f4dc573f4337c48ea01c7daf0e1104fa
+link  : 00e57768efa19a853637ff82a03f80cf81ce4b9aa6980384812e5d80efc5a031
+head  : 00e57768efa19a853637ff82a03f80cf81ce4b9aa6980384812e5d80efc5a031
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
